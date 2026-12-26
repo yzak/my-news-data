@@ -1,0 +1,1814 @@
+{
+  "updated": "2026-12-26",
+  "areas": [
+    {
+      "id": "tsunashima",
+      "name": "綱島周辺",
+      "origin": "綱島駅"
+    },
+    {
+      "id": "tarumachi",
+      "name": "樽町周辺",
+      "origin": "樽町・トレッサ横浜"
+    }
+  ],
+  "shops": [
+    {
+      "id": "mcd-tsunashima-ekimae",
+      "area": "tsunashima",
+      "name": "マクドナルド 綱島駅前店",
+      "chain": "mcd",
+      "category": "ハンバーガー",
+      "kana": "まくどなるど まっく",
+      "address": "綱島西1-6-21",
+      "walk_m": 30,
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {},
+      "mobile_order": {
+        "smbc_touch7": true,
+        "paypay": true,
+        "rakuten_pay": true
+      },
+      "coupons": [],
+      "boosts": [
+        {
+          "title": "モバイルオーダーでPayPay支払い時 最大2%付与クーポン",
+          "method": "paypay",
+          "where": "mobile",
+          "rate": 2,
+          "min": null,
+          "cap": null,
+          "start": "",
+          "end": "2026-12-29"
+        }
+      ],
+      "notes": [
+        "店頭のポイントカード提示は終了（楽天ペイ払いなら楽天ポイントが貯まる）",
+        "7%は対象チェーンでも一部店舗対象外の場合あり"
+      ],
+      "sources": [
+        "https://appllio.com/mcdonalds-payment-methods",
+        "https://www.bcnretail.com/market/detail/20231002_366949.html",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
+        "https://tasdesign.co.jp/mcdonalds/",
+        "https://fastfood.geomedian.com/tsunashima-sta/"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "starbucks-etomo-tsunashima",
+      "area": "tsunashima",
+      "name": "スターバックス エトモ綱島店",
+      "chain": "starbucks",
+      "category": "カフェ",
+      "kana": "すたーばっくす すたば",
+      "address": "綱島西1-1-8",
+      "walk_m": 80,
+      "place": "エトモ綱島（駅ビル）",
+      "pay": {
+        "smbc_touch7": null,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": null
+      },
+      "points": {},
+      "mobile_order": {
+        "smbc_touch7": true
+      },
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "7%はモバイルオーダー（Apple Payのみ）が対象と報道",
+        "楽天ペイ・交通系ICは店舗により不可の情報あり"
+      ],
+      "sources": [
+        "https://cafe.geomedian.com/station/tsunashima-sta/",
+        "https://www.bcnretail.com/market/detail/20250917_555864.html",
+        "https://ichioshi.smt.docomo.ne.jp/articles/common/506895"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "starbucks-tsutaya-shintsunashima",
+      "area": "tsunashima",
+      "name": "スターバックス TSUTAYA BOOKSTORE 新綱島店",
+      "chain": "starbucks",
+      "category": "カフェ",
+      "kana": "すたーばっくす すたば つたや",
+      "address": "綱島東1-9-9",
+      "walk_m": null,
+      "place": "新綱島スクエア",
+      "pay": {
+        "smbc_touch7": null,
+        "credit": true,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "mobile_order": {
+        "smbc_touch7": true
+      },
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "7%はモバイルオーダー（Apple Payのみ）が対象と報道",
+        "書店併設店は支払い方法が異なる場合あり（未確認）"
+      ],
+      "sources": [
+        "https://cafe.geomedian.com/station/tsunashima-sta/",
+        "https://www.bcnretail.com/market/detail/20250917_555864.html"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "tullys-shintsunashima-square",
+      "area": "tsunashima",
+      "name": "タリーズコーヒー 新綱島スクエア店",
+      "chain": "tullys",
+      "category": "カフェ",
+      "kana": "たりーず",
+      "address": "綱島東1-9-10",
+      "walk_m": 160,
+      "place": "新綱島スクエア",
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": true,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "新綱島駅南口から徒歩2分",
+        "楽天ポイントカード導入の報道あり（率は未確認）",
+        "アプリ注文はタリーズカード払いのみ"
+      ],
+      "sources": [
+        "https://cafe.geomedian.com/area/yokohama-kohoku-ward/tullys/238097/",
+        "https://www.bcnretail.com/market/detail/20220707_287554.html",
+        "https://paymentnavi.com/paymentnews/171616.html"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "doutor-cs-tsunashima-nishiguchi",
+      "area": "tsunashima",
+      "name": "ドトールコーヒーショップ 綱島西口店",
+      "chain": "doutor",
+      "category": "カフェ",
+      "kana": "どとーる",
+      "address": "綱島西2-2-1",
+      "walk_m": 140,
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "7%対象と複数記事に記載（公式一覧は直接未確認）",
+        "バリューカード払いは他社ポイント対象外"
+      ],
+      "sources": [
+        "https://www.mapion.co.jp/phonebook/M01012CE06/7.html",
+        "https://www.for-it.co.jp/mediverse/creditcard/mitsui-nl-shop/",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "doutor-coffeeten-tsunashima",
+      "area": "tsunashima",
+      "name": "ドトール珈琲店 綱島西口店",
+      "chain": "doutor-ten",
+      "category": "カフェ",
+      "kana": "どとーる こーひーてん",
+      "address": "",
+      "walk_m": 240,
+      "pay": {
+        "smbc_touch7": null,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "フルサービス業態。7%対象かは未確認"
+      ],
+      "sources": [
+        "https://tsunashimania.com/doutorcoffeeten-morning/"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "ueshima-tsunashima",
+      "area": "tsunashima",
+      "name": "上島珈琲店 綱島店",
+      "chain": "ueshima",
+      "category": "カフェ",
+      "kana": "うえしまこーひー",
+      "address": "",
+      "walk_m": null,
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "綱島駅西口近く。決済詳細は未確認"
+      ],
+      "sources": [
+        "https://cafe.geomedian.com/station/tsunashima-sta/"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "mos-tsunashima-nishi",
+      "area": "tsunashima",
+      "name": "モスバーガー 綱島西店",
+      "chain": "mos",
+      "category": "ハンバーガー",
+      "kana": "もすばーがー",
+      "address": "綱島西3-1-6",
+      "walk_m": 340,
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": false,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {},
+      "mobile_order": {
+        "smbc_touch7": true,
+        "paypay": true
+      },
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "楽天ペイは不可との記事あり",
+        "交通系ICは2020年発表時点の情報"
+      ],
+      "sources": [
+        "https://fastfood.geomedian.com/tsunashima-sta/",
+        "https://www.mos.jp/company/pr_pdf/pr_201012_1.pdf",
+        "https://money-lifehack.com/store-benefits/mos",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "bk-tsunashima-ekimae",
+      "area": "tsunashima",
+      "name": "バーガーキング 綱島駅前店",
+      "chain": "burgerking",
+      "category": "ハンバーガー",
+      "kana": "ばーがーきんぐ",
+      "address": "綱島東1-2-6",
+      "walk_m": null,
+      "pay": {
+        "smbc_touch7": false,
+        "credit": true,
+        "rakuten_pay": null,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "住所は1サイトのみで確認",
+        "楽天ペイは未確認"
+      ],
+      "sources": [
+        "https://fastfood.geomedian.com/tsunashima-sta/",
+        "https://ichioshi.smt.docomo.ne.jp/articles/limited/25514"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "kfc-tsunashima",
+      "area": "tsunashima",
+      "name": "ケンタッキーフライドチキン 綱島店",
+      "chain": "kfc",
+      "category": "フライドチキン",
+      "kana": "けんたっきー けんた",
+      "address": "綱島西1-8-1",
+      "walk_m": 120,
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {
+        "rakuten": 0.5
+      },
+      "mobile_order": {
+        "smbc_touch7": true
+      },
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "楽天ポイントは200円(税抜)で1pt",
+        "交通系はネットオーダー不可"
+      ],
+      "sources": [
+        "https://fastfood.geomedian.com/tsunashima-sta/",
+        "https://aumo.jp/articles/1927941",
+        "https://money-lifehack.com/store-benefits/kfc",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "misterdonut-tsunashima-ekimae",
+      "area": "tsunashima",
+      "name": "ミスタードーナツ 綱島駅前ショップ",
+      "chain": "misterdonut",
+      "category": "ドーナツ",
+      "kana": "みすたーどーなつ みすど",
+      "address": "綱島西1-8-1",
+      "walk_m": 110,
+      "pay": {
+        "smbc_touch7": false,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "楽天ポイントカード提示で貯まる（率は未確認）",
+        "決済はショップにより異なる"
+      ],
+      "sources": [
+        "https://md.mapion.co.jp/b/misterdonut/info/0359/",
+        "https://www.bcnretail.com/market/detail/20220905_295124.html",
+        "https://pricey.jp/web/articles/5687"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "sukiya-tsunashima-nishiguchi",
+      "area": "tsunashima",
+      "name": "すき家 綱島駅西口店",
+      "chain": "sukiya",
+      "category": "牛丼",
+      "kana": "すきや ぎゅうどん",
+      "address": "綱島西1-10-10",
+      "walk_m": null,
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {
+        "rakuten": 0.5,
+        "v": 0.5
+      },
+      "mobile_order": {
+        "smbc_touch7": true,
+        "paypay": true
+      },
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "ポイントは1会計1種類のみ（未確認）"
+      ],
+      "sources": [
+        "https://maps.sukiya.jp/jp/detail/1591.html",
+        "https://ichioshi.smt.docomo.ne.jp/articles/limited/32821",
+        "https://apps.apple.com/JP/app/id1452441389",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
+        "https://t-point.tsite.jp/store/gourmet/"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "yoshinoya-tsunashima-higashiguchi",
+      "area": "tsunashima",
+      "name": "吉野家 綱島駅東口店",
+      "chain": "yoshinoya",
+      "category": "牛丼",
+      "kana": "よしのや ぎゅうどん",
+      "address": "綱島西1-1-32",
+      "walk_m": 129,
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {
+        "rakuten": 0.5,
+        "v": 0.5
+      },
+      "mobile_order": {
+        "smbc_touch7": true
+      },
+      "coupons": [
+        {
+          "title": "年末感謝祭 アプリ週替わりクーポン（サイドメニュー30〜50円引き）",
+          "start": "2026-12-01",
+          "end": "2026-12-28",
+          "where": "吉野家公式アプリ",
+          "kind": "item",
+          "off": 50,
+          "min": null
+        }
+      ],
+      "boosts": [],
+      "notes": [
+        "店名は東口だが住所は綱島西",
+        "PayPay一部非対応店ありの記事あり"
+      ],
+      "sources": [
+        "https://gurunavi.com/en/ghj5200/mp/rst",
+        "https://matsunosuke.jp/yoshinoya-tpoint/",
+        "https://matsunosuke.jp/yoshinoya-rakuten-point-card/",
+        "https://www.bcnretail.com/market/detail/20250204_490119.html",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
+        "https://natchan4900.com/restaurant-year-end-campaign-2026/"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "matsuya-tsunashima",
+      "area": "tsunashima",
+      "name": "松屋 綱島店",
+      "chain": "matsuya",
+      "category": "牛めし",
+      "kana": "まつや ぎゅうめし",
+      "address": "綱島西1-1-3",
+      "walk_m": 80,
+      "place": "青柳ビル1F",
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "24時間営業",
+        "クレカは券売機で一部店舗のみ",
+        "交通系はモバイルオーダー不可"
+      ],
+      "sources": [
+        "https://gurunavi.com/en/e911767/rst",
+        "https://pkg.navitime.co.jp/matsuyafoods/spot/detail?code=0000000292",
+        "https://pricey.jp/web/articles/5681"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "matsunoya-shintsunashima",
+      "area": "tsunashima",
+      "name": "松のや 新綱島店",
+      "chain": "matsunoya",
+      "category": "とんかつ",
+      "kana": "まつのや とんかつ",
+      "address": "綱島東1-8-7",
+      "walk_m": null,
+      "place": "新綱島MICCA HANARE北",
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": true
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "2026年10月28日開店",
+        "営業時間は情報源で異なる"
+      ],
+      "sources": [
+        "https://pkg.navitime.co.jp/matsuyafoods/spot/detail?code=0000002590",
+        "https://kaiten-heiten.saitama-magazine.co.jp/news/store-kanagawa-yokohama-20261028-960ec2f4/",
+        "https://pricey.jp/web/articles/5681"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "hidakaya-tsunashima-nishiguchi",
+      "area": "tsunashima",
+      "name": "日高屋 綱島西口店",
+      "chain": "hidakaya",
+      "category": "中華・ラーメン",
+      "kana": "ひだかや らーめん",
+      "address": "綱島西1-11-2",
+      "walk_m": 110,
+      "pay": {
+        "smbc_touch7": false,
+        "credit": true,
+        "rakuten_pay": null,
+        "paypay": true,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "楽天ポイントカード利用可の記事あり（率は未確認）",
+        "電子マネーは一部店舗のみ"
+      ],
+      "sources": [
+        "https://www.mapion.co.jp/phonebook/M51006/14109/86509214_ipcbl/",
+        "https://www.pricey.jp/web/articles/5768",
+        "https://paypay.ne.jp/store-case/restaurant/3052_hidakaya/"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "ohsho-tsunashima-ekimae",
+      "area": "tsunashima",
+      "name": "餃子の王将 綱島駅前店",
+      "chain": "ohsho",
+      "category": "中華",
+      "kana": "ぎょうざのおうしょう",
+      "address": "綱島東1-1-5",
+      "walk_m": 80,
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "7%対象は2026年11月1日利用分から",
+        "定休日は情報源で異なる（火曜定休の記載あり）",
+        "QR決済は店舗により異なる"
+      ],
+      "sources": [
+        "https://gurunavi.com/en/gagn905/rst/",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
+        "https://lifestyle.assist-all.co.jp/ohsho-payment-methods/"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "coco-tsunashima-ekimae",
+      "area": "tsunashima",
+      "name": "CoCo壱番屋 港北区綱島駅前店",
+      "chain": "cocoichi",
+      "category": "カレー",
+      "kana": "ここいち ここいちばんや かれー",
+      "address": "",
+      "walk_m": 200,
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "住所は未確認（一覧サイトのみ）"
+      ],
+      "sources": [
+        "https://tokubai.co.jp/transit/rail_lines/station_groups/4966/restaurant"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "fujisoba-tsunashima",
+      "area": "tsunashima",
+      "name": "名代 富士そば 綱島店",
+      "chain": "fujisoba",
+      "category": "そば",
+      "kana": "ふじそば",
+      "address": "綱島西1-1-5",
+      "walk_m": null,
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "24時間営業",
+        "決済方法は未確認"
+      ],
+      "sources": [
+        "https://hiyosi.net/2025/03/19/tsunashima_station_2025/",
+        "https://retty.me/area/PRE14/ARE35/SUB58204/100001368310/"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "ippudo-shintsunashima",
+      "area": "tsunashima",
+      "name": "一風堂 新綱島スクエア店",
+      "chain": "ippudo",
+      "category": "ラーメン",
+      "kana": "いっぷうどう らーめん",
+      "address": "綱島東1-9-10",
+      "walk_m": 160,
+      "place": "新綱島スクエア1F",
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "新綱島駅南口から徒歩2分",
+        "決済方法は未確認"
+      ],
+      "sources": [
+        "https://stores.ippudo.com/1141"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "gusto-tsunashima",
+      "area": "tsunashima",
+      "name": "ガスト 綱島店",
+      "chain": "gusto",
+      "category": "ファミレス",
+      "kana": "がすと",
+      "address": "綱島東1-1-6",
+      "walk_m": 80,
+      "place": "2F",
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {},
+      "coupons": [
+        {
+          "title": "年末年始 わいわい乾杯フェス セットクーポン（税込500円の組み合わせから）",
+          "start": "2026-12-22",
+          "end": "2027-01-04",
+          "where": "店内",
+          "kind": "item",
+          "off": null,
+          "min": null
+        }
+      ],
+      "boosts": [],
+      "notes": [
+        "すかいらーくアプリ提示で0.5%、楽天・V・dのいずれか1つも提示可（他社分の率は未確認）"
+      ],
+      "sources": [
+        "https://takeout.skylark.co.jp/store/go?store_code=017709",
+        "https://www.bcnretail.com/market/detail/20230816_354639.html",
+        "https://www.bcnretail.com/market/detail/20240517_425023.html",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
+        "https://www.pricey.jp/web/articles/5255"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "gyukaku-tsunashima",
+      "area": "tsunashima",
+      "name": "牛角 綱島店",
+      "chain": "gyukaku",
+      "category": "焼肉",
+      "kana": "ぎゅうかく やきにく",
+      "address": "綱島西1-14-5",
+      "walk_m": null,
+      "place": "ジョイビル1F",
+      "pay": {
+        "smbc_touch7": false,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {
+        "v": 0.5
+      },
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "Vポイントは200円で1pt",
+        "交通系は店舗により異なる"
+      ],
+      "sources": [
+        "https://www.colowide.co.jp/gs/store_detail.php?id=104171",
+        "https://pricey.jp/web/articles/5787",
+        "https://t-point.tsite.jp/store/gourmet/"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "torikizoku-tsunashima",
+      "area": "tsunashima",
+      "name": "鳥貴族 綱島店",
+      "chain": "torikizoku",
+      "category": "焼き鳥",
+      "kana": "とりきぞく",
+      "address": "綱島西1-10-10",
+      "walk_m": 160,
+      "place": "B1F",
+      "pay": {
+        "smbc_touch7": false,
+        "credit": true,
+        "rakuten_pay": null,
+        "paypay": true,
+        "transit_ic": false
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "交通系は基本非対応（店舗差あり）",
+        "共通ポイント不可"
+      ],
+      "sources": [
+        "https://retty.me/area/PRE14/ARE35/SUB58204/100000726042/",
+        "https://www.pricey.jp/web/articles/5912"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "kushitanaka-tsunashima",
+      "area": "tsunashima",
+      "name": "串カツ田中 綱島店",
+      "chain": "kushitanaka",
+      "category": "串カツ",
+      "kana": "くしかつたなか",
+      "address": "綱島西2-2-9",
+      "walk_m": 240,
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": false
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "クレカは一部店舗のみ",
+        "共通ポイント不可"
+      ],
+      "sources": [
+        "https://restaurant.kushi-tanaka.com/detail/1017/",
+        "https://pricey.jp/web/articles/5857"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "seven-tsunashima-kitaguchi",
+      "area": "tsunashima",
+      "name": "セブン-イレブン 横浜綱島駅北口店",
+      "chain": "seven",
+      "category": "コンビニ",
+      "kana": "せぶんいれぶん せぶん",
+      "address": "綱島東1-1-6",
+      "walk_m": 33,
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "楽天・Vポイントカードは不可"
+      ],
+      "sources": [
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
+        "https://paymentnavi.com/paymentnews/87210.html",
+        "https://www.navitime.co.jp/around/category/poi?node=00002483&category=0201"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "seven-tsunashima-nishi3",
+      "area": "tsunashima",
+      "name": "セブン-イレブン 横浜綱島西3丁目店",
+      "chain": "seven",
+      "category": "コンビニ",
+      "kana": "せぶんいれぶん せぶん",
+      "address": "綱島西3-1-20",
+      "walk_m": 310,
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "楽天・Vポイントカードは不可"
+      ],
+      "sources": [
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
+        "https://paymentnavi.com/paymentnews/87210.html",
+        "https://www.mapion.co.jp/phonebook/M02005/14100/ST23240/"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "lawson-tsunashima-ekimae",
+      "area": "tsunashima",
+      "name": "ローソン 綱島駅前店",
+      "chain": "lawson",
+      "category": "コンビニ",
+      "kana": "ろーそん",
+      "address": "綱島西1-6-16",
+      "walk_m": 48,
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "ポイントはPonta・dポイント（楽天・Vは不可）",
+        "7%はローソン一部店舗対象外"
+      ],
+      "sources": [
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
+        "https://money-lifehack.com/store-benefits/lawson",
+        "https://ekitan.com/sta-info/station/2564/convenience-store"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "natural-lawson-tsunashima-eki-nishi",
+      "area": "tsunashima",
+      "name": "ナチュラルローソン 綱島駅西店",
+      "chain": "lawson-natural",
+      "category": "コンビニ",
+      "kana": "なちゅらるろーそん",
+      "address": "綱島西1-9-2",
+      "walk_m": 160,
+      "pay": {
+        "smbc_touch7": null,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "ナチュラルローソンが7%対象かは未確認",
+        "ポイントはPonta・dポイント（楽天・Vは不可）"
+      ],
+      "sources": [
+        "https://www.qol-net.co.jp/pharmacy/map/detail.php?id=951",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
+        "https://money-lifehack.com/store-benefits/lawson"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "lawson-toks-etomo",
+      "area": "tsunashima",
+      "name": "LAWSON+toks エトモ綱島店",
+      "chain": "lawson-toks",
+      "category": "コンビニ",
+      "kana": "ろーそん とっくす",
+      "address": "綱島西1-1-8",
+      "walk_m": null,
+      "place": "エトモ綱島（駅ビル）",
+      "pay": {
+        "smbc_touch7": null,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "駅ナカ型。7%対象かは未確認",
+        "営業6:30〜21:30"
+      ],
+      "sources": [
+        "https://ekitan.com/sta-info/station/2564/convenience-store"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "lawson-tsunashima-nishi3",
+      "area": "tsunashima",
+      "name": "ローソン 綱島西三丁目店",
+      "chain": "lawson",
+      "category": "コンビニ",
+      "kana": "ろーそん",
+      "address": "綱島西3-6-4",
+      "walk_m": null,
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "ポイントはPonta・dポイント（楽天・Vは不可）",
+        "7%はローソン一部店舗対象外"
+      ],
+      "sources": [
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
+        "https://money-lifehack.com/store-benefits/lawson",
+        "https://www.mapion.co.jp/phonebook/M02005/14100/ST23240/"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "ministop-tsunashima",
+      "area": "tsunashima",
+      "name": "ミニストップ 綱島店",
+      "chain": "ministop",
+      "category": "コンビニ",
+      "kana": "みにすとっぷ",
+      "address": "綱島東2-1-5",
+      "walk_m": null,
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "共通ポイントカード不可の記事あり"
+      ],
+      "sources": [
+        "https://www.navitime.co.jp/around/category/poi?node=00002483&category=0201",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
+        "https://pricey.jp/web/articles/5852"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "sukiya-tsunashima-tarumachi",
+      "area": "tarumachi",
+      "name": "すき家 綱島樽町店",
+      "chain": "sukiya",
+      "category": "牛丼",
+      "kana": "すきや ぎゅうどん",
+      "address": "樽町2-1-34",
+      "walk_m": null,
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {
+        "rakuten": 0.5,
+        "v": 0.5
+      },
+      "mobile_order": {
+        "smbc_touch7": true,
+        "paypay": true
+      },
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "3時〜4時は休業"
+      ],
+      "sources": [
+        "https://maps.sukiya.jp/jp/detail/680.html",
+        "https://ichioshi.smt.docomo.ne.jp/articles/limited/32821",
+        "https://apps.apple.com/JP/app/id1452441389",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
+        "https://t-point.tsite.jp/store/gourmet/"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "saizeriya-tsunashima-tarumachi",
+      "area": "tarumachi",
+      "name": "サイゼリヤ 綱島樽町店",
+      "chain": "saizeriya",
+      "category": "ファミレス",
+      "kana": "さいぜりや",
+      "address": "樽町2-6-41",
+      "walk_m": null,
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": false,
+        "paypay": false,
+        "transit_ic": true
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "QR決済は原則不可（一部店舗のみ）",
+        "交通系は一部店舗の記事あり"
+      ],
+      "sources": [
+        "https://www.mapion.co.jp/phonebook/M01010/14109/Ge938575-001/",
+        "https://pricey.jp/web/articles/5628",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "dennys-yokohama-tarumachi",
+      "area": "tarumachi",
+      "name": "デニーズ 横浜樽町店",
+      "chain": "dennys",
+      "category": "ファミレス",
+      "kana": "でにーず",
+      "address": "樽町2-8-41",
+      "walk_m": null,
+      "pay": {
+        "smbc_touch7": false,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "タッチ決済は不可の記事あり"
+      ],
+      "sources": [
+        "https://tabelog.com/kanagawa/C14109/C38249/rstLst/lunch/",
+        "https://www.pricey.jp/web/articles/5849"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "sushiro-tsunashima",
+      "area": "tarumachi",
+      "name": "スシロー 綱島店",
+      "chain": "sushiro",
+      "category": "回転寿司",
+      "kana": "すしろー",
+      "address": "樽町2-4-1",
+      "walk_m": null,
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "スシローポイント100円で1pt（2026年6月〜）",
+        "決済の最新状況は未確認"
+      ],
+      "sources": [
+        "https://place.line.me/businesses/57981689",
+        "https://pricey.jp/web/articles/5661"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "staminataro-yokohama-tsunashima",
+      "area": "tarumachi",
+      "name": "すたみな太郎 横浜綱島店",
+      "chain": "staminataro",
+      "category": "食べ放題",
+      "kana": "すたみなたろう",
+      "address": "樽町2-6-40",
+      "walk_m": null,
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "決済方法は未確認"
+      ],
+      "sources": [
+        "https://tabelog.com/kanagawa/C14109/C38249/rstLst/lunch/"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "seven-tarumachi",
+      "area": "tarumachi",
+      "name": "セブン-イレブン 横浜樽町店",
+      "chain": "seven",
+      "category": "コンビニ",
+      "kana": "せぶんいれぶん せぶん",
+      "address": "樽町1-23-9",
+      "walk_m": null,
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "楽天・Vポイントカードは不可"
+      ],
+      "sources": [
+        "https://www.mapion.co.jp/phonebook/M02005/14109/ILSP0000480924_ipclm/",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
+        "https://paymentnavi.com/paymentnews/87210.html"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "seven-tarumachi2",
+      "area": "tarumachi",
+      "name": "セブン-イレブン 横浜樽町2丁目店",
+      "chain": "seven",
+      "category": "コンビニ",
+      "kana": "せぶんいれぶん せぶん",
+      "address": "樽町2-9-1",
+      "walk_m": null,
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "楽天・Vポイントカードは不可"
+      ],
+      "sources": [
+        "https://map.goo.ne.jp/place/CWRF58HC/",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
+        "https://paymentnavi.com/paymentnews/87210.html"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "seven-tarumachi4",
+      "area": "tarumachi",
+      "name": "セブン-イレブン 横浜樽町4丁目店",
+      "chain": "seven",
+      "category": "コンビニ",
+      "kana": "せぶんいれぶん せぶん",
+      "address": "樽町4-13-20",
+      "walk_m": null,
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "楽天・Vポイントカードは不可"
+      ],
+      "sources": [
+        "https://www.navitime.co.jp/category/0201/14109019000/",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
+        "https://paymentnavi.com/paymentnews/87210.html"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "lawson-kohoku-tarumachi",
+      "area": "tarumachi",
+      "name": "ローソン 港北樽町店",
+      "chain": "lawson",
+      "category": "コンビニ",
+      "kana": "ろーそん",
+      "address": "樽町4-7-20",
+      "walk_m": null,
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "ポイントはPonta・dポイント（楽天・Vは不可）",
+        "7%はローソン一部店舗対象外",
+        "24時間営業"
+      ],
+      "sources": [
+        "https://www.mapion.co.jp/phonebook/M02005/14109/ILSP0000495277_ipclm/",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
+        "https://money-lifehack.com/store-benefits/lawson"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "lawson-tarumachi3",
+      "area": "tarumachi",
+      "name": "ローソン 横浜樽町三丁目店",
+      "chain": "lawson",
+      "category": "コンビニ",
+      "kana": "ろーそん",
+      "address": "樽町3-9-41",
+      "walk_m": null,
+      "pay": {
+        "smbc_touch7": true,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "ポイントはPonta・dポイント（楽天・Vは不可）",
+        "7%はローソン一部店舗対象外"
+      ],
+      "sources": [
+        "https://map.yahoo.co.jp/v3/place/gLeX-i5kGxI",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
+        "https://money-lifehack.com/store-benefits/lawson"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "lawson-3f-tarumachi2",
+      "area": "tarumachi",
+      "name": "ローソン・スリーエフ 港北樽町二丁目店",
+      "chain": "lawson-3f",
+      "category": "コンビニ",
+      "kana": "ろーそん すりーえふ",
+      "address": "樽町2-1-65",
+      "walk_m": null,
+      "pay": {
+        "smbc_touch7": null,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "スリーエフ併設型。7%・決済は未確認"
+      ],
+      "sources": [
+        "https://www.navitime.co.jp/category/0201/14109019000/"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "famima-tarumachi2",
+      "area": "tarumachi",
+      "name": "ファミリーマート 樽町二丁目店",
+      "chain": "famima",
+      "category": "コンビニ",
+      "kana": "ふぁみりーまーと ふぁみま",
+      "address": "樽町2-13-5",
+      "walk_m": null,
+      "pay": {
+        "smbc_touch7": false,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {
+        "rakuten": 0.5
+      },
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "ファミマは7%対象外",
+        "Vポイントはファミペイ連携で利用",
+        "楽天ペイ冬の祭の3店舗抽選はファミマ対象外"
+      ],
+      "sources": [
+        "https://www.mapion.co.jp/phonebook/M02005/14109/ILSP0063219927_ipclm/",
+        "https://www.hayahiroblog.com/smbc-gold-nl-7percent/",
+        "https://www.family.co.jp/company/news_releases/2019/20190410_02.html",
+        "https://payment.rakuten.co.jp/news/2026120102/"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "mcd-tressa",
+      "area": "tarumachi",
+      "name": "マクドナルド トレッサ横浜店",
+      "chain": "mcd",
+      "category": "ハンバーガー",
+      "kana": "まくどなるど まっく",
+      "address": "師岡町700",
+      "walk_m": null,
+      "place": "トレッサ横浜 南棟1F",
+      "pay": {
+        "smbc_touch7": null,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {},
+      "mobile_order": {
+        "smbc_touch7": true,
+        "paypay": true,
+        "rakuten_pay": true
+      },
+      "coupons": [],
+      "boosts": [
+        {
+          "title": "モバイルオーダーでPayPay支払い時 最大2%付与クーポン",
+          "method": "paypay",
+          "where": "mobile",
+          "rate": 2,
+          "min": null,
+          "cap": null,
+          "start": "",
+          "end": "2026-12-29"
+        }
+      ],
+      "notes": [
+        "店頭のポイントカード提示は終了（楽天ペイ払いなら楽天ポイントが貯まる）",
+        "商業施設内の店舗は7%対象外の場合あり（未確認）"
+      ],
+      "sources": [
+        "https://www.tressa-yokohama.jp/shop/gourmet/",
+        "https://appllio.com/mcdonalds-payment-methods",
+        "https://www.bcnretail.com/market/detail/20231002_366949.html",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp",
+        "https://tasdesign.co.jp/mcdonalds/"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "kfc-tressa",
+      "area": "tarumachi",
+      "name": "ケンタッキーフライドチキン トレッサ横浜店",
+      "chain": "kfc",
+      "category": "フライドチキン",
+      "kana": "けんたっきー けんた",
+      "address": "師岡町700",
+      "walk_m": null,
+      "pay": {
+        "smbc_touch7": null,
+        "credit": true,
+        "rakuten_pay": true,
+        "paypay": true,
+        "transit_ic": true
+      },
+      "points": {
+        "rakuten": 0.5
+      },
+      "mobile_order": {
+        "smbc_touch7": true
+      },
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "楽天ポイントは200円(税抜)で1pt",
+        "商業施設内の店舗は7%対象外の場合あり（未確認）"
+      ],
+      "sources": [
+        "https://www.tressa-yokohama.jp/shop/gourmet/",
+        "https://aumo.jp/articles/1927941",
+        "https://money-lifehack.com/store-benefits/kfc",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp"
+      ],
+      "checked": "2026-12-26",
+      "place": "トレッサ横浜 南棟1F"
+    },
+    {
+      "id": "starbucks-tressa",
+      "area": "tarumachi",
+      "name": "スターバックス コーヒー トレッサ横浜店",
+      "chain": "starbucks",
+      "category": "カフェ",
+      "kana": "すたーばっくす すたば",
+      "address": "師岡町700",
+      "walk_m": null,
+      "place": "トレッサ横浜 北棟2F",
+      "pay": {
+        "smbc_touch7": null,
+        "credit": true,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "mobile_order": {
+        "smbc_touch7": true
+      },
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "7%はモバイルオーダー（Apple Payのみ）が対象と報道"
+      ],
+      "sources": [
+        "https://store.starbucks.co.jp/detail-1195/",
+        "https://www.bcnretail.com/market/detail/20250917_555864.html"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "tullys-tressa",
+      "area": "tarumachi",
+      "name": "タリーズコーヒー トレッサ横浜店",
+      "chain": "tullys",
+      "category": "カフェ",
+      "kana": "たりーず",
+      "address": "師岡町700-1",
+      "walk_m": null,
+      "place": "トレッサ横浜 南棟1F",
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "10:00〜20:00"
+      ],
+      "sources": [
+        "https://shop.tullys.co.jp/detail/1000431",
+        "https://www.tressa-yokohama.jp/shop/index.jsp?bf=1&fmt=6&shopid=21440"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "misterdonut-tressa",
+      "area": "tarumachi",
+      "name": "ミスタードーナツ トレッサ横浜店",
+      "chain": "misterdonut",
+      "category": "ドーナツ",
+      "kana": "みすたーどーなつ みすど",
+      "address": "師岡町700",
+      "walk_m": null,
+      "place": "トレッサ横浜 南棟1F フードコート",
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "商業施設内は使える決済が異なる場合あり"
+      ],
+      "sources": [
+        "https://www.tressa-yokohama.jp/shop/gourmet/shoplist02.jsp",
+        "https://pricey.jp/web/articles/5687"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "tenya-tressa",
+      "area": "tarumachi",
+      "name": "天丼てんや トレッサ横浜店",
+      "chain": "tenya",
+      "category": "天丼",
+      "kana": "てんや てんどん",
+      "address": "師岡町700",
+      "walk_m": null,
+      "place": "トレッサ横浜 南棟1F フードコート",
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "ポイントカード不可の記事あり"
+      ],
+      "sources": [
+        "https://www.tressa-yokohama.jp/shop/gourmet/shoplist02.jsp",
+        "https://pricey.jp/web/articles/5903"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "marugame-tressa",
+      "area": "tarumachi",
+      "name": "丸亀製麺 トレッサ横浜店",
+      "chain": "marugame",
+      "category": "うどん",
+      "kana": "まるがめせいめん うどん",
+      "address": "師岡町700",
+      "walk_m": null,
+      "place": "トレッサ横浜 南棟1F フードコート",
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "楽天ポイントの扱いは情報が食い違う"
+      ],
+      "sources": [
+        "https://www.tressa-yokohama.jp/shop/gourmet/shoplist02.jsp",
+        "https://pricey.jp/web/articles/5671"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "gindaco-tressa",
+      "area": "tarumachi",
+      "name": "築地銀だこ トレッサ横浜店",
+      "chain": "gindaco",
+      "category": "たこ焼き",
+      "kana": "ぎんだこ たこやき",
+      "address": "師岡町700",
+      "walk_m": null,
+      "place": "トレッサ横浜 南棟1F フードコート",
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "施設内店は施設の決済が使える場合あり"
+      ],
+      "sources": [
+        "https://www.tressa-yokohama.jp/shop/gourmet/shoplist02.jsp",
+        "https://pricey.jp/web/articles/5946"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "ringerhut-tressa",
+      "area": "tarumachi",
+      "name": "長崎ちゃんぽん リンガーハット トレッサ横浜店",
+      "chain": "ringerhut",
+      "category": "ちゃんぽん",
+      "kana": "りんがーはっと ちゃんぽん",
+      "address": "師岡町700",
+      "walk_m": null,
+      "place": "トレッサ横浜 南棟1F フードコート",
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "クレカは一部店舗のみ"
+      ],
+      "sources": [
+        "https://www.tressa-yokohama.jp/shop/gourmet/shoplist02.jsp",
+        "https://pricey.jp/web/articles/5903"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "ootoya-tressa",
+      "area": "tarumachi",
+      "name": "大戸屋 トレッサ横浜店",
+      "chain": "ootoya",
+      "category": "定食",
+      "kana": "おおとや ていしょく",
+      "address": "師岡町700",
+      "walk_m": null,
+      "place": "トレッサ横浜 南棟2F",
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "楽天ポイント直接利用は2024年3月廃止の記事あり"
+      ],
+      "sources": [
+        "https://www.tressa-yokohama.jp/shop/gourmet/shoplist01.jsp",
+        "https://pricey.jp/web/articles/5765"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "goemon-tressa",
+      "area": "tarumachi",
+      "name": "洋麺屋 五右衛門 トレッサ横浜店",
+      "chain": "goemon",
+      "category": "パスタ",
+      "kana": "ごえもん ぱすた",
+      "address": "師岡町700",
+      "walk_m": null,
+      "place": "トレッサ横浜",
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "決済方法は未確認"
+      ],
+      "sources": [
+        "https://www.tressa-yokohama.jp/shop/gourmet/shoplist01.jsp"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "hoshino-tressa",
+      "area": "tarumachi",
+      "name": "星乃珈琲店 トレッサ横浜店",
+      "chain": "hoshino",
+      "category": "カフェ",
+      "kana": "ほしのこーひー",
+      "address": "師岡町700",
+      "walk_m": null,
+      "place": "トレッサ横浜",
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "決済は店舗ごとに異なる"
+      ],
+      "sources": [
+        "https://www.tressa-yokohama.jp/shop/gourmet/shoplist01.jsp",
+        "https://pricey.jp/web/articles/5765"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "shabuyo-tressa",
+      "area": "tarumachi",
+      "name": "しゃぶ葉 トレッサ横浜店",
+      "chain": "shabuyo",
+      "category": "しゃぶしゃぶ",
+      "kana": "しゃぶよう しゃぶしゃぶ",
+      "address": "師岡町700",
+      "walk_m": null,
+      "place": "トレッサ横浜",
+      "pay": {
+        "smbc_touch7": null,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "商業施設内の店舗は7%対象外の場合あり（未確認）",
+        "すかいらーくアプリ提示で0.5%、楽天・V・dのいずれか1つも提示可（他社分の率は未確認）"
+      ],
+      "sources": [
+        "https://www.tressa-yokohama.jp/shop/gourmet/shoplist01.jsp",
+        "https://okayunoouchi.com/goout-tressayokohama/",
+        "https://www.bcnretail.com/market/detail/20230816_354639.html",
+        "https://www.bcnretail.com/market/detail/20240517_425023.html",
+        "https://www.smbc-card.com/nyukai/merit/proper_p5.jsp"
+      ],
+      "checked": "2026-12-26"
+    },
+    {
+      "id": "misaki-tressa",
+      "area": "tarumachi",
+      "name": "回転寿司みさき トレッサ横浜店",
+      "chain": "misaki",
+      "category": "回転寿司",
+      "kana": "かいてんずし みさき",
+      "address": "師岡町700",
+      "walk_m": null,
+      "place": "トレッサ横浜 南棟2F",
+      "pay": {
+        "smbc_touch7": false,
+        "credit": null,
+        "rakuten_pay": null,
+        "paypay": null,
+        "transit_ic": null
+      },
+      "points": {},
+      "coupons": [],
+      "boosts": [],
+      "notes": [
+        "決済方法は未確認"
+      ],
+      "sources": [
+        "https://www.tressa-yokohama.jp/shop/gourmet/shoplist01.jsp"
+      ],
+      "checked": "2026-12-26"
+    }
+  ]
+}
